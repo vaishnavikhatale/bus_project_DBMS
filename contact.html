@@ -1,0 +1,139 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us - Bus Reservation System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #eef2f7;
+      color: #333;
+    }
+    .contact-header {
+      background: #3399ff;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .contact-header h1 {
+      margin: 0;
+      font-size: 2.8em;
+    }
+    .contact-container {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 40px;
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .contact-info, .contact-form {
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      flex: 1;
+    }
+    .contact-info h2, .contact-form h2 {
+      color: #0066cc;
+      margin-top: 0;
+    }
+    .contact-info p {
+      margin: 10px 0;
+      line-height: 1.6;
+    }
+    .contact-info .icon {
+      display: inline-block;
+      width: 24px;
+      vertical-align: middle;
+      margin-right: 10px;
+      color: #3399ff;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    form label {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    form input, form textarea {
+      margin-top: 5px;
+      padding: 12px;
+      font-size: 1em;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      resize: vertical;
+    }
+    form input:focus, form textarea:focus {
+      border-color: #3399ff;
+      outline: none;
+      box-shadow: 0 0 5px rgba(51,153,255,0.4);
+    }
+    form button {
+      margin-top: 20px;
+      padding: 12px;
+      font-size: 1.1em;
+      color: white;
+      background: #3399ff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    form button:hover {
+      background: #287acc;
+    }
+    @media (max-width: 800px) {
+      .contact-container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contact-header">
+    <h1>Contact Us</h1>
+    <p>We’re here to help and answer any question you might have.</p>
+  </div>
+
+  <div class="contact-container">
+    <div class="contact-info">
+      <h2>Our Office</h2>
+      <p><span class="icon">📍</span> 123 Vadgoan ,Pune City, Maharastra </p>
+      <p><span class="icon">📞</span>+91- 1234567890</p>
+      <p><span class="icon">✉️</span> abc@gmail.com</p>
+
+      <h2>Business Hours</h2>
+      <p>Monday – Friday: 9:00 AM – 6:00 PM</p>
+      <p>Saturday: 10:00 AM – 4:00 PM</p>
+      <p>Sunday: Closed</p>
+    </div>
+
+    <div class="contact-form">
+      <h2>Send Us a Message</h2>
+      <form action="submit_contact.php" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required placeholder="Your Name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required placeholder="Your Email">
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="Subject">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Type your message here..."></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

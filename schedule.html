@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bus Schedule - YourBusReserve</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Reset & base */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #f0f2f5;
+      color: #333;
+      line-height: 1.6;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #2a3f54;
+    }
+
+    /* Container */
+    .schedule-container {
+      max-width: 1000px;
+      margin: auto;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    /* Header Row (for filters) */
+    .schedule-filter {
+      padding: 20px;
+      background-color: #2a3f54;
+      color: #fff;
+    }
+    .schedule-filter form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      align-items: center;
+      justify-content: center;
+    }
+    .schedule-filter select, .schedule-filter input[type="date"], .schedule-filter button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 4px;
+    }
+    .schedule-filter select, .schedule-filter input[type="date"] {
+      background: #f9f9f9;
+      color: #333;
+    }
+    .schedule-filter button {
+      background-color: #ff8c00;
+      color: #fff;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .schedule-filter button:hover {
+      background-color: #e07b00;
+    }
+
+    /* Table for schedule */
+    .schedule-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .schedule-table thead {
+      background-color: #2a3f54;
+      color: #fff;
+    }
+    .schedule-table thead th {
+      padding: 15px;
+      text-align: left;
+    }
+    .schedule-table tbody tr {
+      transition: background-color 0.2s ease;
+      cursor: pointer;
+    }
+    .schedule-table tbody tr:nth-child(even) {
+      background: #f7f7f7;
+    }
+    .schedule-table tbody tr:hover {
+      background-color: #e8f4ff;
+    }
+    .schedule-table tbody td {
+      padding: 15px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .schedule-filter form {
+        flex-direction: column;
+      }
+      .schedule-table thead {
+        display: none;
+      }
+      .schedule-table, .schedule-table tbody, .schedule-table tr, .schedule-table td {
+        display: block;
+        width: 100%;
+      }
+      .schedule-table tr {
+        margin-bottom: 15px;
+      }
+      .schedule-table td {
+        padding-left: 50%;
+        position: relative;
+      }
+      /* Labels on small screens */
+      .schedule-table td::before {
+        position: absolute;
+        left: 15px;
+        width: 45%;
+        padding-right: 10px;
+        white-space: nowrap;
+        font-weight: bold;
+      }
+      .schedule-table td:nth-of-type(1)::before { content: "Route"; }
+      .schedule-table td:nth-of-type(2)::before { content: "Departure"; }
+      .schedule-table td:nth-of-type(3)::before { content: "Arrival"; }
+      .schedule-table td:nth-of-type(4)::before { content: "Duration"; }
+      .schedule-table td:nth-of-type(5)::before { content: "Availability"; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Bus Schedule</h1>
+
+  <div class="schedule-container">
+    <div class="schedule-filter">
+      <form action="#" method="get">
+        <select name="route" id="route">
+          <option value="" disabled selected>Select Route</option>
+          <option value="A→B">Route A → B</option>
+          <option value="B→C">Route B → C</option>
+          <option value="A→C">Route A → C</option>
+        </select>
+
+        <input type="date" name="date" id="date">
+
+        <button type="submit">Show Schedule</button>
+      </form>
+    </div>
+
+    <table class="schedule-table">
+      <thead>
+        <tr>
+          <th>Route</th>
+          <th>Departure</th>
+          <th>Arrival</th>
+          <th>Duration</th>
+          <th>Availability</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Route A → B</td>
+          <td>06:30 AM</td>
+          <td>09:15 AM</td>
+          <td>2h 45m</td>
+          <td>Seats Available</td>
+        </tr>
+        <tr>
+          <td>Route A → C</td>
+          <td>07:00 AM</td>
+          <td>11:00 AM</td>
+          <td>4h 0m</td>
+          <td>Full</td>
+        </tr>
+        <tr>
+          <td>Route B → C</td>
+          <td>08:15 AM</td>
+          <td>10:50 AM</td>
+          <td>2h 35m</td>
+          <td>Seats Available</td>
+        </tr>
+        <tr>
+          <td>Route A → B</td>
+          <td>11:00 AM</td>
+          <td>01:45 PM</td>
+          <td>2h 45m</td>
+          <td>Seats Available</td>
+        </tr>
+        <!-- More rows -->
+      </tbody>
+    </table>
+
+  </div>
+
+</body>
+</html>

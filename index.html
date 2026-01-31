@@ -1,0 +1,110 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bus Reservation System</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <h1 class="logo">BusBooking</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#">Book Ticket</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="login-btn">
+        <a href="login.html">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <h2>Book Your Bus Tickets Online</h2>
+        <p>Fast, easy, and secure bus ticket booking system.</p>
+        <a href="#" class="btn">Book Now</a>
+      </div>
+      <div class="hero-image">
+        <img src="images\logo.png" alt="Bus Image">
+      </div>
+    </div>
+  </section>
+
+  <!-- CAROUSEL GALLERY ABOVE FEATURES -->
+  <section class="carousel">
+    <div class="carousel-track">
+      <img src="images\buss1.jpg" alt="Bus 1">
+      <img src="images\buss2.jpg" alt="Bus 2">
+      <img src="images\buss3.jpg" alt="Bus 3">
+      <img src="images\buss4.jpg" alt="Bus 4">
+      <img src="images\buss5.jpg" alt="Bus 5">
+      <!-- Duplicate first 2 for seamless loop -->
+      <img src="images\buss1.jpg" alt="Bus 1">
+      <img src="images\buss2.jpg" alt="Bus 2">
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+<div class="educational-cards">Informational-cards</div>
+    <div class="mini-cards">
+      <div
+        class="cards"
+        onmouseover="changeImg(`bus1-img-1`,`bus1.png-gif.gif`)"
+        onmouseout="changeImg(`bus1-img-1`,`bus1.png`)"
+      >
+        <div class="bx-1">
+          <img src="bus1.png" id="bus1-img-1" />
+        </div>
+        <div class="bx-2"></div>
+      </div>
+      <div
+        class="cards"
+        onmouseover="changeImg(`bus2-img-2`,`bus2.png-gif.gif`)"
+        onmouseout="changeImg(`bus2-img-2`,`bus2.png`)"
+      >
+        <div class="bx-2"></div>
+        <div class="bx-1">
+          <img src="bus2.png" id="bus2-img-2" />
+        </div>
+      </div>
+      <div
+        class="cards"
+        onmouseover="changeImg(`bus3-img-3`,`bus3.jpg-gif.gif`)"
+        onmouseout="changeImg(`bus3-img-3`,`bus3.jpg`)"
+      >
+        <div class="bx-1">
+          <img src="bus3.jpg" id="bus3-img-3" />
+        </div>
+        <div class="bx-2"></div>
+      </div>
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer">
+      <div class="social-media-logo">
+        <img src="images/static-github.png" alt="GitHub Logo">
+        <img src="images/static-instagram.png" alt="Instagram Logo">
+        <img src="images/static-facebook.png" alt="Facebook Logo">
+        <img src="images/static-linkedin.png" alt="LinkedIn Logo">
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
